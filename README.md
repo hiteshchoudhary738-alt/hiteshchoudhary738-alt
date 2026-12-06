@@ -9,11 +9,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=120&section=header" width="100%"/>
 </p>
 
-##  Tech Arsenal
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,css,react,nextjs,nodejs,express,mongodb,postgres,tailwind,git,github,vscode,firebase,vercel&perline=7" />
-</p>
 
 ##  What I'm Currently Doing
 
@@ -23,12 +18,10 @@ const Hitesh = {
     interests: [
         "Full Stack Development",
         "Data Structures & Algorithms",
-        "Artificial Intelligence",
-        "Sports Technology"
+        "Artificial Intelligence"
     ],
-    currentlyLearning: ["DSA", "React", "Backend Development"],
-    hobbies: ["Cricket", "Coding", "Building Projects"],
-    motto: "Consistency beats everything."
+    currentlyLearning: ["DSA", "Backend Development"],
+    hobbies: ["Cricket", "Coding", "Building Projects"]
 };
 ```
 
