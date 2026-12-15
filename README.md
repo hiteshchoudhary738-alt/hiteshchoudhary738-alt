@@ -8,14 +8,14 @@
 
 ```javascript
 const Hitesh = {
-    education: "B.Tech IT @ RGIPT",
+    education: "B.Tech IT",
     interests: [
         "Full Stack Development",
         "Data Structures & Algorithms",
         "Artificial Intelligence"
     ],
     currentlyLearning: ["DSA", "Backend Development"],
-    hobbies: ["Cricket", "Coding", "Building Projects"]
+    hobbies: ["Cricket", "Coding"]
 };
 ```
 
